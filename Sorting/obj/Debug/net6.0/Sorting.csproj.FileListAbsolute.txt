@@ -1,0 +1,14 @@
+C:\NMU work\Sorting\Sorting\bin\Debug\net6.0\Sorting.exe
+C:\NMU work\Sorting\Sorting\bin\Debug\net6.0\Sorting.deps.json
+C:\NMU work\Sorting\Sorting\bin\Debug\net6.0\Sorting.runtimeconfig.json
+C:\NMU work\Sorting\Sorting\bin\Debug\net6.0\Sorting.dll
+C:\NMU work\Sorting\Sorting\bin\Debug\net6.0\Sorting.pdb
+C:\NMU work\Sorting\Sorting\obj\Debug\net6.0\Sorting.GeneratedMSBuildEditorConfig.editorconfig
+C:\NMU work\Sorting\Sorting\obj\Debug\net6.0\Sorting.AssemblyInfoInputs.cache
+C:\NMU work\Sorting\Sorting\obj\Debug\net6.0\Sorting.AssemblyInfo.cs
+C:\NMU work\Sorting\Sorting\obj\Debug\net6.0\Sorting.csproj.CoreCompileInputs.cache
+C:\NMU work\Sorting\Sorting\obj\Debug\net6.0\Sorting.dll
+C:\NMU work\Sorting\Sorting\obj\Debug\net6.0\refint\Sorting.dll
+C:\NMU work\Sorting\Sorting\obj\Debug\net6.0\Sorting.pdb
+C:\NMU work\Sorting\Sorting\obj\Debug\net6.0\Sorting.genruntimeconfig.cache
+C:\NMU work\Sorting\Sorting\obj\Debug\net6.0\ref\Sorting.dll
